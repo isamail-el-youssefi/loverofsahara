@@ -18,7 +18,7 @@ interface Env {
 }
 type Handler = (ctx: { request: Request; env: Env }) => Promise<Response>;
 
-const MIN_PASSWORD = 12;
+const MIN_PASSWORD = 10;
 const MAX_REPLY = 1500;
 
 const json = (body: unknown, status = 200) =>

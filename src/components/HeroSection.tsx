@@ -43,8 +43,8 @@ export function HeroSection() {
             {h.eyebrow}
           </p>
 
-          <h1 className="text-4xl sm:text-5xl lg:text-[52px] font-light! leading-[1.08] tracking-[-0.04em] text-white">
-            {h.pre}<br className="hero-br" /><i className="hero-em">{h.em}</i>{h.post}
+          <h1 className="text-4xl sm:text-5xl lg:text-[52px] font-light! max-md:font-medium! leading-[1.08] tracking-[-0.04em] text-white">
+            {h.pre}<br className="hero-br" /><i className="hero-em max-md:font-medium!">{h.em}</i>{h.post}
           </h1>
 
           {/* Shown only in the Sahara Editorial font choice */}

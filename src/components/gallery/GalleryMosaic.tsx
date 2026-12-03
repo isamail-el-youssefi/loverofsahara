@@ -16,7 +16,7 @@ export function GalleryMosaic() {
   return (
     <div className="relative">
       <Navbar theme="light" />
-      <section className="px-4 pb-28 pt-36 md:px-10 md:pt-44">
+      <section className="px-4 pb-28 pt-24 md:px-10 md:pt-44">
         <div className="grid items-end gap-8 pb-10 lg:grid-cols-12 lg:gap-16 lg:pb-14">
           <div className="lg:col-span-7">
             <p className="eyebrow mb-5 text-[13px] font-medium uppercase tracking-[0.18em] text-neutral-500">{t.eyebrow}</p>

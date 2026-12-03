@@ -100,7 +100,7 @@ export function Trips() {
   ];
 
   return (
-    <div className="relative py-44">
+    <div className="relative py-44 max-md:pt-24">
       <Navbar theme="light" />
       <section className="px-4 md:px-10">
         <div className="flex w-full flex-col items-end gap-6 pb-10 lg:flex-row">

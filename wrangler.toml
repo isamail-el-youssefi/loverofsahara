@@ -14,9 +14,9 @@ database_name = "lover-reviews"
 database_id = "5fffa75c-c0a7-4f08-b1fb-cff52dceefd3"
 migrations_dir = "migrations"
 
-# [[r2_buckets]]
-# binding = "PHOTOS"
-# bucket_name = "review-photos"
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "review-photos"
 
-# [vars]
-# PHOTOS_BASE_URL = "https://REPLACE_WITH_R2_PUBLIC_URL"
+[vars]
+PHOTOS_BASE_URL = "https://pub-97421bc1ae5a45f19847504d93de4174.r2.dev"

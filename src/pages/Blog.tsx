@@ -15,7 +15,7 @@ export function Blog() {
   const articles = localizedArticles(lang);
 
   return (
-    <div className="relative py-44">
+    <div className="relative py-44 max-md:pt-24">
       <Navbar theme="light" />
       <section className="px-4 md:px-10">
         <div className="flex flex-col lg:flex-row items-end gap-6 w-full pb-14">

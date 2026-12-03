@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reviews admin</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f6f4f0; color: #1c1a17; font: 15px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 14px 60px; }
+  h1 { font-size: 24px; margin: 0 0 18px; }
+  article, form { background: #fff; border: 1px solid #e6e1d8; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+  /* 16px inputs stop iPhones zooming in on focus */
+  input, textarea { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #cfc8bb; border-radius: 8px; }
+  textarea { min-height: 90px; resize: vertical; margin-top: 12px; }
+  button { font: inherit; font-weight: 600; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 1px solid #1c1a17; background: #1c1a17; color: #fff; cursor: pointer; }
+  button.plain { background: none; color: #1c1a17; }
+  button.danger { background: none; border-color: #b3261e; color: #b3261e; margin-left: auto; }
+  button:disabled { opacity: .5; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .meta { color: #6f695f; font-size: 13px; overflow-wrap: anywhere; }
+  .comment { white-space: pre-wrap; overflow-wrap: anywhere; margin: 10px 0 0; }
+  .photos { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .photos img { width: 72px; height: 72px; object-fit: cover; border-radius: 6px; }
+  #msg { min-height: 1.5em; margin: 0 0 10px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Reviews</h1>
+  <p id="msg" role="status"></p>
+  <form id="login">
+    <input id="password" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required>
+    <div class="row"><button>Sign in</button></div>
+  </form>
+  <div id="tools" class="row" hidden style="margin: 0 0 12px">
+    <button id="refresh" class="plain" type="button">Refresh</button>
+    <button id="logout" class="plain" type="button">Sign out</button>
+  </div>
+  <div id="list"></div>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const KEY = "los-admin";
+  let password = sessionStorage.getItem(KEY) || "";
+
+  const say = (text) => { $("msg").textContent = text; };
+
+  // Text is only ever set with textContent: reviews are written by strangers.
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  async function api(method, { query = "", body } = {}) {
+    const res = await fetch("/api/admin/reviews" + query, {
+      method,
+      headers: { Authorization: "Bearer " + encodeURIComponent(password), "Content-Type": "application/json" },
+      body: body && JSON.stringify(body),
+    });
+    const data = await res.json().catch(() => null);
+    if (res.status === 401) signOut();
+    if (!res.ok || !data) throw new Error((data && data.error) || "Request failed. Is the site deployed with the admin API?");
+    return data;
+  }
+
+  function signOut() {
+    password = "";
+    sessionStorage.removeItem(KEY);
+    $("list").replaceChildren();
+    $("login").hidden = false;
+    $("tools").hidden = true;
+  }
+
+  // Runs an action with the button disabled and reports the outcome.
+  async function act(button, done, work) {
+    button.disabled = true;
+    say("Working…");
+    try {
+      await work();
+      say(done);
+    } catch (e) {
+      say(e.message);
+    }
+    button.disabled = false;
+  }
+
+  function card(r) {
+    const reply = el("textarea", { value: r.reply_text || "", maxLength: 1500, placeholder: "Write a public reply…" });
+    reply.setAttribute("aria-label", "Reply to " + r.name);
+    const save = el("button", { type: "button", textContent: "Save reply" });
+    const remove = el("button", { type: "button", className: "danger", textContent: "Delete review" });
+    const photos = JSON.parse(r.photos || "[]").map((src) =>
+      el("a", { href: src, target: "_blank", rel: "noopener" }, el("img", { src, alt: "Review photo", loading: "lazy" })));
+
+    const node = el("article", {},
+      el("strong", { textContent: r.name + "  " + "★".repeat(r.rating) + "☆".repeat(5 - r.rating) }),
+      el("div", { className: "meta", textContent: [r.date, r.trip, r.email].filter(Boolean).join(" · ") }),
+      el("p", { className: "comment", textContent: r.comment }),
+      el("div", { className: "photos" }, ...photos),
+      reply,
+      el("div", { className: "row" }, save, remove));
+
+    save.onclick = () => act(save, "Reply saved. The site shows it within a minute.", async () => {
+      const data = await api("PATCH", { body: { id: r.id, reply: reply.value } });
+      reply.value = data.reply_text || "";
+    });
+    remove.onclick = () => {
+      if (!confirm("Delete the review by " + r.name + "? This cannot be undone.")) return;
+      act(remove, "Review deleted.", async () => {
+        await api("DELETE", { query: "?id=" + encodeURIComponent(r.id) });
+        node.remove();
+      });
+    };
+    return node;
+  }
+
+  async function load() {
+    say("Loading…");
+    try {
+      const { reviews } = await api("GET");
+      sessionStorage.setItem(KEY, password);
+      $("login").hidden = true;
+      $("tools").hidden = false;
+      $("list").replaceChildren(...reviews.map(card));
+      say(reviews.length + (reviews.length === 1 ? " review" : " reviews"));
+    } catch (e) {
+      say(e.message);
+    }
+  }
+
+  $("login").onsubmit = (e) => {
+    e.preventDefault();
+    password = $("password").value;
+    $("password").value = "";
+    load();
+  };
+  $("refresh").onclick = load;
+  $("logout").onclick = () => { signOut(); say("Signed out."); };
+  if (password) load();
+</script>
+</body>
+</html>

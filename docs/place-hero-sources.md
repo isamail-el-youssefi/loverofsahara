@@ -25,5 +25,8 @@ No licence was checked (decided by the owner). To swap a photo, replace the file
 | taznakht | 2212x1355 | 2212x1355 | 633 KB | https://www.ksarighnda.com/wp-content/uploads/2024/08/GettyImages-654748428.jpg |
 | agdz | 5185x2917 | 2400x1350 | 547 KB | https://res.cloudinary.com/enchanting/image/upload/v1/artemis-mdm/2c47f22f-78da-43cf-9568-56e76fc3ab8b.jpg |
 | draa-valley | 1920x1080 | 1920x1080 | 207 KB | https://www.kasbah-hnini.com/assets/img/kasbah-hnini-draa-river-01.jpg |
-| zagora | 2282x1200 | 2282x1200 | 259 KB | https://sunnyexcursion.com/wp-content/uploads/2018/12/Zagora-Desert-Tour-from-Marrakech-Experience-the-Moroccan-Sahara.jpg |
+| zagora | 2284x1587 | 2284x1587 | 260 KB | https://commons.wikimedia.org/wiki/File:Zagora.jpg (replaced an earlier dunes photo that did not show the town) |
 | tamgroute | 2500x1406 | 2400x1350 | 501 KB | https://images.squarespace-cdn.com/content/v1/625ee46a9ebedb7903000af1/bb0754b9-58b1-4578-aac8-ca254df7eba0/IMG_9093.png |
+| erg-chegaga | 2200x1464 | 2200x1464 | 143 KB | https://commons.wikimedia.org/wiki/File:NIK5444_Erg_Chegaga_November_first_morning_photo_Nikbarte.jpg |
+| lake-iriki | 3430x2414 | 2400x1689 | 737 KB | https://commons.wikimedia.org/wiki/File:Iriqui_Lake_-_panoramio_-_Angela_Stefanoni.jpg |
+| foum-zguid | 3776x2520 | 2400x1602 | 441 KB | https://commons.wikimedia.org/wiki/File:Maroc_Foum_Zguid_centre_ville.jpg |

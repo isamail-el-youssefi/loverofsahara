@@ -167,11 +167,11 @@ export function StopsShowcase({
             {/* Row highlight */}
             <span
               aria-hidden
-              className={`absolute inset-0 -mx-4 rounded-lg bg-white/[0.06] transition-all duration-300 ease-out ${
+              className={`absolute inset-0 bg-white/[0.06] transition-all duration-300 ease-out ${
                 shown === i ? "scale-100 opacity-100" : "scale-95 opacity-0"
               }`}
             />
-            <div className={`relative flex items-center gap-4 ${row}`}>
+            <div className={`relative flex items-center gap-4 px-3 ${row}`}>
               <span className="w-7 shrink-0 text-[12px] tabular-nums text-white/50">{pad(i + 1)}</span>
               <span className={`inline-flex flex-1 items-center gap-2 leading-tight tracking-[-0.01em] ${name}`}>
                 {s.href ? (

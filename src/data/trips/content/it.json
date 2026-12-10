@@ -102,7 +102,7 @@
   },
   "6-day-sahara-odyssey": {
     "marketingTitle": "Orizzonti di Dune - Odissea Sahariana di 6 Giorni",
-    "summary": "Esplora kasbah, valli e gole. Incontra i nomadi, attraversa passi montani e vivi la vita del deserto con passeggiate in cammello, tramonti e bivacchi stellati. Concludi con una tranquilla visita all'oasi di Fint e alla Kasbah Ait Ben Haddou.",
+    "summary": "Esplora kasbah, valli e gole. Incontra i nomadi, attraversa passi montani e vivi la vita del deserto con passeggiate in cammello, tramonti e bivacchi stellati. Concludi con una visita alla Kasbah Ait Ben Haddou.",
     "title": "Odissea nel Sahara di 6 Giorni",
     "keyStops": [
       "Passo del Tizi n'Tichka",
@@ -116,8 +116,7 @@
       "Tamegroute (Villaggio della Ceramica e Biblioteca)",
       "Deserto di Mhamid e Dune di Chegaga",
       "Dune di Chegaga",
-      "Taznakhte (Villaggio dei Tappeti)",
-      "Oasi di Fint"
+      "Taznakhte (Villaggio dei Tappeti)"
     ],
     "included": [
       "Veicolo Toyota Prado Land Cruiser con autista, carburante e assicurazione",
@@ -140,7 +139,7 @@
     "itinerary": [
       {
         "day": 1,
-        "text": "Partenza mattutina da Marrakech, in direzione dell'Alto Atlante via il Passo Tichka a 2.260 metri di altitudine. La prima tappa sarà la Kasbah Ait Ben Haddou, villaggi fortificati... Pranzo alla Kasbah e in direzione di Ouarzazate con sosta fotografica presso gli studi cinematografici e la Kasbah di Taourirt, prima di proseguire per El Kelâa des M'Gouna, un grande villaggio a 1.450 metri di altitudine, situato quasi all'incrocio delle valli M'Goun e Dadès. Prenderemo la rotta della Valle delle Rose passando per Ait Saïd, Tourbist, Tamalout, che ci porterà a Bou-Tgharar nella Valle delle Rose. Continuiamo sulla pista verso la Kasbah Glaoui di Ait-Youl ai margini della Valle del Dadès. Prima notte alla pensione Rihana. Molto pulita e confortevole, ideale per un soggiorno di una notte."
+        "text": "Partenza mattutina da Marrakech, in direzione dell'Alto Atlante via il Passo Tichka a 2.260 metri di altitudine, poi discesa verso Ouarzazate. Pranzo a Ouarzazate, con sosta fotografica presso gli studi cinematografici e la Kasbah di Taourirt, prima di proseguire per El Kelâa des M'Gouna, un grande villaggio a 1.450 metri di altitudine, situato quasi all'incrocio delle valli M'Goun e Dadès. Prenderemo la rotta della Valle delle Rose passando per Ait Saïd, Tourbist, Tamalout, che ci porterà a Bou-Tgharar nella Valle delle Rose. Continuiamo sulla pista verso la Kasbah Glaoui di Ait-Youl ai margini della Valle del Dadès. Prima notte alla pensione Rihana. Molto pulita e confortevole, ideale per un soggiorno di una notte."
       },
       {
         "day": 2,

@@ -64,11 +64,6 @@
         "lng": -5.85
       },
       {
-        "name": "Agoudal",
-        "lat": 32,
-        "lng": -5.49
-      },
-      {
         "name": "Gorges Todgha",
         "lat": 31.59,
         "lng": -5.59
@@ -259,14 +254,9 @@
         "lng": -7.99
       },
       {
-        "name": "Telouet",
-        "lat": 31.33,
-        "lng": -7.23
-      },
-      {
-        "name": "Ait Ben Haddou",
-        "lat": 31.047,
-        "lng": -7.1319
+        "name": "Tizi n Tichka Pass",
+        "lat": 31.286,
+        "lng": -7.381
       },
       {
         "name": "Ouarzazate",
@@ -287,11 +277,6 @@
         "name": "Msemrir",
         "lat": 31.52,
         "lng": -5.85
-      },
-      {
-        "name": "Agoudal",
-        "lat": 32,
-        "lng": -5.49
       },
       {
         "name": "Gorges Todgha",
@@ -329,9 +314,19 @@
         "lng": -7.2
       },
       {
-        "name": "Oasis Fint",
-        "lat": 31.02,
-        "lng": -7.18
+        "name": "Ait Ben Haddou",
+        "lat": 31.047,
+        "lng": -7.1319
+      },
+      {
+        "name": "Telouet",
+        "lat": 31.33,
+        "lng": -7.23
+      },
+      {
+        "name": "Tizi n Tichka Pass",
+        "lat": 31.286,
+        "lng": -7.381
       },
       {
         "name": "Marrakech",
@@ -340,14 +335,14 @@
       }
     ],
     "dayRoutes": [
-      "MARRAKECH - AIT BEN HADOU - OUARZAZATE - GORGES DE DADES:",
+      "MARRAKECH - TIZI N TICHKA - OUARZAZATE - GORGES DE DADES:",
       "BOUMALN DADES - MSEMRIR - GORGES TODGHA",
       "GORGES TODGHA - ZAGORA - DESERT CHEGAGA",
       "DESERT CHEGAGA",
       "CHEGAGA - FOUM ZGUID - AIT BEN HADDOU",
       "AIT BEN HADDOU - TELOUET - TIZI N TICHKA - MARRAKECH"
     ],
-    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m76!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m61!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xda2ee4ca063e53b%3A0x572beafbbe5f9c7a!2sAgoudal!3m2!1d32.0136829!2d-5.485646!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
     "cover": "canyon",
     "cardImage": "/trip3.jpg"
   },
@@ -517,7 +512,7 @@
       "GORGES DADES - VALLEE DES ROSES - AIT BEN HADDOU",
       "AIT BEN HADDOU - TAZNAKHT - TALIOUINE - AGADIR"
     ],
-    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m76!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m61!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xda2ee4ca063e53b%3A0x572beafbbe5f9c7a!2sAgoudal!3m2!1d32.0136829!2d-5.485646!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
     "cover": "atlantic",
     "cardImage": "/card/7.jpg"
   },
@@ -615,7 +610,7 @@
       "ERG CHIGAGA - KHARTE LGARSIME (5h marche)",
       "TRANSFERT 4X4 - M'HAMID - ZAGORA - OUARZAZATE/MARRAKECH"
     ],
-    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m76!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m61!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xda2ee4ca063e53b%3A0x572beafbbe5f9c7a!2sAgoudal!3m2!1d32.0136829!2d-5.485646!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
     "cover": "canyon",
     "cardImage": "/card/2.jpg"
   },
@@ -1422,11 +1417,6 @@
         "lng": -5.85
       },
       {
-        "name": "Agoudal",
-        "lat": 32,
-        "lng": -5.49
-      },
-      {
         "name": "Gorges Todgha",
         "lat": 31.59,
         "lng": -5.59
@@ -1481,7 +1471,7 @@
       "CHEGAGA - KASBAH AIT BEN HADDOU",
       "AIT BEN HADOU - KASBAH TELOUET - TIZI N TICHKA - MARRAKECH"
     ],
-    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m76!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m61!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xda2ee4ca063e53b%3A0x572beafbbe5f9c7a!2sAgoudal!3m2!1d32.0136829!2d-5.485646!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d2179308.580457014!2d-8.041271658848718!3d30.91468365565008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e0!4m5!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakech!3m2!1d31.622522399999998!2d-7.989825799999999!4m5!1s0xdbad1b4f4eec3db%3A0xc8f42823faa70485!2sTelouet!3m2!1d31.288832799999998!2d-7.239665899999999!4m5!1s0xdbae06120411439%3A0x4d090f64a0ec123a!2sA%C3%AFt%20Ben%20Haddou!3m2!1d31.047043!2d-7.1318996!4m5!1s0xda3328c8a8c64bf%3A0x257d57d5120009c0!2sGorges%20du%20Dad%C3%A8s!3m2!1d31.4532146!2d-5.9675869!4m5!1s0xdbd333073ecf085%3A0xa44fdd883982eb80!2sTodgha%20Gorges!3m2!1d31.5219851!2d-5.5273977!4m5!1s0xdbce13812474325%3A0xf0c05a2ca46b1680!2sCaf%C3%A9%20%26%20Restaurant%20Auberge%20Tiza%2C%20Tizi%20n%2C%20tazazerte!3m2!1d31.112658999999997!2d-5.777202!4m5!1s0xdbc36ea58680e95%3A0x75e9e9fb616de232!2sZagora!3m2!1d30.3428747!2d-5.8377713!4m5!1s0xdbdcdadaabfdf03%3A0x82addcb39e23d4e2!2sTamegroute!3m2!1d30.2638799!2d-5.6799816!4m5!1s0xdbe62978e766f85%3A0xf9f632f826725240!2sMhamid!3m2!1d29.8257743!2d-5.7234007!5e0!3m2!1sen!2sma!4v1749228542026!5m2!1sen!2sma&zoom=8",
     "cover": "caravan",
     "cardImage": "/card/9.jpg"
   },

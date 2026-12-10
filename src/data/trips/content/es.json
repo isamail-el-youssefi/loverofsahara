@@ -102,7 +102,7 @@
   },
   "6-day-sahara-odyssey": {
     "marketingTitle": "Horizontes de Dunas - Odisea Sahariana de 6 Días",
-    "summary": "Explora kasbas, valles y gargantas. Conoce a nómadas, atraviesa puertos de montaña y experimenta la vida del desierto con paseos en camello, atardeceres y vivacs bajo las estrellas. Finaliza con una visita tranquila al oasis de Fint y la Kasbah Ait Ben Haddou.",
+    "summary": "Explora kasbas, valles y gargantas. Conoce a nómadas, atraviesa puertos de montaña y experimenta la vida del desierto con paseos en camello, atardeceres y vivacs bajo las estrellas. Finaliza con una visita a la Kasbah Ait Ben Haddou.",
     "title": "Odisea Sahariana de 6 Días",
     "keyStops": [
       "Puerto de Tizi n'Tichka",
@@ -116,8 +116,7 @@
       "Tamegroute (Pueblo de Alfarería y Biblioteca)",
       "Desierto de Mhamid y Dunas del Erg Chegaga",
       "Dunas del Erg Chegaga",
-      "Taznakhte (Pueblo de Alfombras)",
-      "Oasis de Fint"
+      "Taznakhte (Pueblo de Alfombras)"
     ],
     "included": [
       "Vehículo Toyota Prado Land Cruiser con conductor, combustible y seguro",
@@ -140,7 +139,7 @@
     "itinerary": [
       {
         "day": 1,
-        "text": "Salida por la mañana de Marrakech, hacia el Alto Atlas a través del Paso de Tichka a 2.260 metros de altitud. La primera parada será la Kasbah Ait Ben Haddou, pueblos fortificados... Almuerzo en la Kasbah y dirección hacia Ouarzazate con parada para fotos en los estudios de cine y la Kasbah de Taourirt, antes de continuar hacia El Kelâa des M'Gouna, un gran pueblo a 1.450 metros de altitud, situado casi en la unión de los valles de M'Goun y Dadès. Tomaremos la ruta del Valle de las Rosas pasando por Ait Saïd, Tourbist, Tamalout, que nos llevará a Bou-Tgharar en el Valle de las Rosas. Continuamos por la pista hacia la Kasbah Glaoui de Ait-Youl al borde del Valle del Dadès. Primera noche en la casa de huéspedes Rihana. Muy limpia y cómoda, ideal para una estancia de una noche."
+        "text": "Salida por la mañana de Marrakech, hacia el Alto Atlas a través del Paso de Tichka a 2.260 metros de altitud, y bajada hacia Ouarzazate. Almuerzo en Ouarzazate, con parada para fotos en los estudios de cine y la Kasbah de Taourirt, antes de continuar hacia El Kelâa des M'Gouna, un gran pueblo a 1.450 metros de altitud, situado casi en la unión de los valles de M'Goun y Dadès. Tomaremos la ruta del Valle de las Rosas pasando por Ait Saïd, Tourbist, Tamalout, que nos llevará a Bou-Tgharar en el Valle de las Rosas. Continuamos por la pista hacia la Kasbah Glaoui de Ait-Youl al borde del Valle del Dadès. Primera noche en la casa de huéspedes Rihana. Muy limpia y cómoda, ideal para una estancia de una noche."
       },
       {
         "day": 2,

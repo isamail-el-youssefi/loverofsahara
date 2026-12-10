@@ -9,6 +9,7 @@ import { ArrowUpRight } from "lucide-react";
 import { clip } from "@/lib/seoData";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { placeHref, placeIdForStop } from "@/data/places";
+import { placeHero } from "@/data/places/heroes";
 import { tripImage } from "@/data/trips";
 import { fadeUp } from "@/lib/animations";
 import { useIntroStyle } from "@/hooks/use-intro-style";
@@ -79,17 +80,18 @@ export function RedDotLayout({ ctx, dayPanels = false }: { ctx: TripCtx; dayPane
     [trip.itinerary, stops],
   );
 
-  // Preview photo per stop. Stops carry no photos of their own, so each takes one from the first day that
-  // touches it (stops on the same day get different photos); the cover is the fallback.
+  // Preview photo per stop: the place's own photo when it has one, otherwise a photo from the first day that
+  // touches it (stops on the same day get different photos); the cover is the last fallback.
   const stopsWithImages = stops.map((s, i) => {
     const d = dayStops.findIndex((list) => list.includes(i));
     const photos = d >= 0 ? ctx.dayImages(d + 1) : [];
     const rank = d >= 0 ? dayStops[d]!.indexOf(i) : 0;
     const path = photos.length ? photos[rank % photos.length] : undefined;
     const placeId = placeIdForStop(s.name);
+    const hero = placeId ? placeHero(placeId) : undefined;
     return {
       name: s.name,
-      image: (path && tripImage(path, 560)) || ctx.coverFallback,
+      image: hero || (path && tripImage(path, 560)) || ctx.coverFallback,
       ...(placeId ? { href: placeHref(placeId) } : {}),
     };
   });

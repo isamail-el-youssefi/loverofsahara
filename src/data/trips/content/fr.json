@@ -102,7 +102,7 @@
   },
   "6-day-sahara-odyssey": {
     "marketingTitle": "Horizons des Dunes – 6 Jours au Sahara",
-    "summary": "Explorez les kasbahs, les vallées et les gorges. Rencontrez des nomades, traversez des cols de montagne et vivez la vie du désert avec des balades à dos de chameau, des couchers de soleil et des bivouacs étoilés. Terminez par une visite paisible de l'oasis de Fint et de la Kasbah Ait Ben Haddou.",
+    "summary": "Explorez les kasbahs, les vallées et les gorges. Rencontrez des nomades, traversez des cols de montagne et vivez la vie du désert avec des balades à dos de chameau, des couchers de soleil et des bivouacs étoilés. Terminez par une visite de la Kasbah Ait Ben Haddou.",
     "title": "Odyssée Saharienne de 6 Jours",
     "keyStops": [
       "Col du Tizi n'Tichka",
@@ -116,8 +116,7 @@
       "Tamegroute (Village de Poterie & Bibliothèque)",
       "Désert de Mhamid & Dunes de l'Erg Chegaga",
       "Dunes de l'Erg Chegaga",
-      "Taznakhte (Village des Tapis)",
-      "Oasis de Fint"
+      "Taznakhte (Village des Tapis)"
     ],
     "included": [
       "Véhicule Toyota Prado Land Cruiser avec chauffeur, carburant et assurance",
@@ -140,7 +139,7 @@
     "itinerary": [
       {
         "day": 1,
-        "text": "Départ de Marrakech la matinée, direction le Haut Atlas via le col de Tichka situé à 2260 d’altitude. Le premier arrêt sera, la Kasbah Ait ben Hadou villages fortifiés, …Déjeuner à la Kasbah et direction vers Ouarzazate stop pour la photo au studio cinéma et la Kasbah de Taourirt, avant de rejoindre El Kelâa des M’Gouna, gros village à 1450 m d'altitude, situé presque à la jonction des vallées du M’Goun et du Dadès. Piste de la Vallée des Roses en passant par Ait Saîd, Tourbist, Tamalout, qui nous amènera à Bou-Tgharar dans la Vallée des Roses. On continue sur la piste vers la kasbah du Glaoui Ait-Youl en bordure de la vallée du Dadès. Première nuit à l’auberge. Très propre et confortable, idéal pour un passage d'une nuitée."
+        "text": "Départ de Marrakech la matinée, direction le Haut Atlas via le col de Tichka situé à 2260 m d’altitude, puis descente vers Ouarzazate. Déjeuner à Ouarzazate, stop pour la photo au studio cinéma et la Kasbah de Taourirt, avant de rejoindre El Kelâa des M’Gouna, gros village à 1450 m d'altitude, situé presque à la jonction des vallées du M’Goun et du Dadès. Piste de la Vallée des Roses en passant par Ait Saîd, Tourbist, Tamalout, qui nous amènera à Bou-Tgharar dans la Vallée des Roses. On continue sur la piste vers la kasbah du Glaoui Ait-Youl en bordure de la vallée du Dadès. Première nuit à l’auberge. Très propre et confortable, idéal pour un passage d'une nuitée."
       },
       {
         "day": 2,

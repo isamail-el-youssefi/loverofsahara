@@ -102,7 +102,7 @@
   },
   "6-day-sahara-odyssey": {
     "marketingTitle": "Dünenhorizonte - 6-Tägige Sahara-Odyssee",
-    "summary": "Erkunden Sie Kasbahs, Täler und Schluchten. Treffen Sie Nomaden, wandern Sie über Bergpässe und erleben Sie das Wüstenleben mit Kamelritten, Sonnenuntergängen und Biwaks unter Sternen. Beenden Sie die Reise mit einem friedlichen Besuch der Fint-Oase und der Kasbah Ait Ben Haddou.",
+    "summary": "Erkunden Sie Kasbahs, Täler und Schluchten. Treffen Sie Nomaden, wandern Sie über Bergpässe und erleben Sie das Wüstenleben mit Kamelritten, Sonnenuntergängen und Biwaks unter Sternen. Beenden Sie die Reise mit einem Besuch der Kasbah Ait Ben Haddou.",
     "title": "6-Tägige Sahara-Odyssee",
     "keyStops": [
       "Tizi n'Tichka-Pass",
@@ -116,8 +116,7 @@
       "Tamegroute (Töpferdorf & Bibliothek)",
       "Mhamid-Wüste & Erg Chegaga-Dünen",
       "Erg Chegaga-Dünen",
-      "Taznakhte (Teppichdorf)",
-      "Fint-Oase"
+      "Taznakhte (Teppichdorf)"
     ],
     "included": [
       "Toyota Prado Land Cruiser Fahrzeug mit Fahrer, Treibstoff und Versicherung",
@@ -140,7 +139,7 @@
     "itinerary": [
       {
         "day": 1,
-        "text": "Morgendliche Abfahrt von Marrakesch in Richtung Hoher Atlas über den Tichka-Pass auf 2.260 Metern Höhe. Der erste Halt ist die Kasbah Ait Ben Haddou, befestigte Dörfer... Mittagessen in der Kasbah und Weiterfahrt nach Ouarzazate mit Fotostopp bei den Filmstudios und der Kasbah von Taourirt, bevor wir El Kelâa des M'Gouna erreichen, ein großes Dorf auf 1.450 Metern Höhe, das fast am Zusammenfluss der Täler M'Goun und Dadès liegt. Wir nehmen die Route durch das Tal der Rosen über Ait Saïd, Tourbist und Tamalout, die uns nach Bou-Tgharar im Tal der Rosen führt. Wir folgen der Piste in Richtung der Glaoui-Kasbah von Ait-Youl am Rande des Dadès-Tals. Erste Nacht in der Pension Rihana. Sehr sauber und komfortabel, ideal für einen Aufenthalt von einer Nacht."
+        "text": "Morgendliche Abfahrt von Marrakesch in Richtung Hoher Atlas über den Tichka-Pass auf 2.260 Metern Höhe, dann hinunter nach Ouarzazate. Mittagessen in Ouarzazate mit Fotostopp bei den Filmstudios und der Kasbah von Taourirt, bevor wir El Kelâa des M'Gouna erreichen, ein großes Dorf auf 1.450 Metern Höhe, das fast am Zusammenfluss der Täler M'Goun und Dadès liegt. Wir nehmen die Route durch das Tal der Rosen über Ait Saïd, Tourbist und Tamalout, die uns nach Bou-Tgharar im Tal der Rosen führt. Wir folgen der Piste in Richtung der Glaoui-Kasbah von Ait-Youl am Rande des Dadès-Tals. Erste Nacht in der Pension Rihana. Sehr sauber und komfortabel, ideal für einen Aufenthalt von einer Nacht."
       },
       {
         "day": 2,

@@ -102,7 +102,7 @@
   },
   "6-day-sahara-odyssey": {
     "marketingTitle": "Dune Horizons - 6 Day Sahara Odyssey",
-    "summary": "Explore kasbahs, valleys, and gorges. Meet nomads, trek through mountain passes, and experience desert life with camel rides, sunsets, and starlit bivouacs. End with a peaceful visit to the Fint Oasis and Ait Ben Haddou Kasbah.",
+    "summary": "Explore kasbahs, valleys, and gorges. Meet nomads, trek through mountain passes, and experience desert life with camel rides, sunsets, and starlit bivouacs. End with a visit to the Ait Ben Haddou Kasbah.",
     "title": "6 Day Sahara Odyssey",
     "keyStops": [
       "Tizi n'Tichka Pass",
@@ -116,8 +116,7 @@
       "Tamegroute (Pottery Village & Library)",
       "Mhamid Desert & Erg Chegaga Dunes",
       "Dunes of Erg Chegaga",
-      "Taznakhte (Carpet Village)",
-      "Fint Oasis"
+      "Taznakhte (Carpet Village)"
     ],
     "included": [
       "Toyota Prado Land Cruiser vehicle with driver, fuel, and insurance",
@@ -140,7 +139,7 @@
     "itinerary": [
       {
         "day": 1,
-        "text": "Morning departure from Marrakech, heading to the High Atlas via the Tichka Pass at 2,260 meters altitude. The first stop will be the Kasbah Ait Ben Haddou, fortified villages... Lunch at the Kasbah and heading toward Ouarzazate with a photo stop at the cinema studios and the Kasbah of Taourirt, before continuing to El Kelâa des M'Gouna, a large village at 1,450 meters altitude, located almost at the junction of the M'Goun and Dadès valleys. We'll take the Valley of Roses route passing through Ait Saïd, Tourbist, Tamalout, which will bring us to Bou-Tgharar in the Valley of Roses. We continue on the track toward the Glaoui Kasbah of Ait-Youl at the edge of the Dadès Valley. First night at the Rihana guesthouse. Very clean and comfortable, ideal for a one-night stay."
+        "text": "Morning departure from Marrakech, heading to the High Atlas via the Tichka Pass at 2,260 meters altitude, then down to Ouarzazate. Lunch in Ouarzazate, with a photo stop at the cinema studios and the Kasbah of Taourirt, before continuing to El Kelâa des M'Gouna, a large village at 1,450 meters altitude, located almost at the junction of the M'Goun and Dadès valleys. We'll take the Valley of Roses route passing through Ait Saïd, Tourbist, Tamalout, which will bring us to Bou-Tgharar in the Valley of Roses. We continue on the track toward the Glaoui Kasbah of Ait-Youl at the edge of the Dadès Valley. First night at the Rihana guesthouse. Very clean and comfortable, ideal for a one-night stay."
       },
       {
         "day": 2,

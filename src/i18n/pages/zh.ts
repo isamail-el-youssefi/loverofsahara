@@ -21,7 +21,7 @@ export const zh: PageStrings = {
     ],
     whereEyebrow: "我们的位置",
     whereTitle: "扎戈拉，撒哈拉之门",
-    whereText: "我们的团队住在扎戈拉，也提供从马拉喀什和阿加迪尔出发的行程。",
+    whereText: "我们的团队住在扎戈拉，所有行程均从扎戈拉出发。",
     tabs: ["联系", "如何进行", "找到我们", "您的向导", "常见问题"],
     talking: "您将与{role}{name}交流。",
     born: "他在扎戈拉出生长大，与本地团队亲自规划每一次旅行。欢迎使用{langs}与我们联系。",

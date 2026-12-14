@@ -34,6 +34,8 @@ export const TripMetaSchema = z.object({
   category: z.enum(TRIP_CATEGORIES),
   durationDays: z.number().int().positive(),
   departureCity: z.string().min(1),
+  /** "night": the tier rates are per person per night (a 2-day trip is charged 1 night). Default: per day. */
+  rateUnit: z.enum(["day", "night"]).optional(),
   pricing: z.array(PricingTierSchema).min(1),
   stops: z.array(StopSchema),
   /** Route headline per day (the old site hard-coded these in uppercase English). */

@@ -6,7 +6,7 @@ export const fr: SiteStrings = {
     homeDescription:
       "Expéditions authentiques dans le Sahara, camps de luxe, traversées des dunes en 4x4 et treks à dos de dromadaire dans l’Erg Chegaga, au départ de Zagora, Maroc.",
     agencyDescription:
-      "Expéditions privées dans le Sahara, treks à dos de dromadaire et traversées des dunes en 4x4, au départ de Zagora, Marrakech et Agadir, Maroc.",
+      "Expéditions privées dans le Sahara, treks à dos de dromadaire et traversées des dunes en 4x4, au départ de Zagora, Maroc.",
     aboutTitle: "À propos : Salah Mouna et l’équipe de Lover of Sahara",
     aboutDescription:
       "Faites la connaissance de Salah Mouna, né et élevé à Zagora, et de l’équipe locale de Lover of Sahara : expéditions privées en 4x4, camps nomades et treks à dos de dromadaire dans l’Erg Chegaga.",
@@ -78,7 +78,7 @@ export const fr: SiteStrings = {
     faq: [
       { q: "Les expéditions sont-elles privées ?", a: "Oui. Chaque expédition est un voyage privé en 4x4 avec un itinéraire sur mesure : vous êtes seul avec votre groupe et votre guide." },
       { q: "Qui sera notre guide ?", a: "Salah Mouna et notre équipe locale de Zagora. Salah parle berbère, arabe, français et anglais." },
-      { q: "D’où partent les voyages ?", a: "Nous organisons des voyages au départ de Zagora, Marrakech et Agadir, à travers l’Erg Chegaga et le sud du Maroc." },
+      { q: "D’où partent les voyages ?", a: "Tous nos voyages partent de Zagora, à travers l’Erg Chegaga et le sud du Maroc." },
       { q: "Le voyage peut-il être adapté à nos envies ?", a: "Oui. Tous les voyages peuvent être personnalisés selon vos préférences. Indiquez-nous vos dates et la taille de votre groupe, et nous composerons le voyage autour de vous." },
       { q: "Que faut-il emporter ?", a: "Notre guide des bagages pour le désert, sur le blog, détaille les vêtements, la protection solaire et ce qu’il faut prévoir pour une nuit en camp." },
     ],

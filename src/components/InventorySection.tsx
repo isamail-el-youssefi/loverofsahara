@@ -11,7 +11,7 @@ const tabs = [
     id: 1,
     title: "1. Customise Your Sahara Route & Camp",
     content:
-      "Select your departure point from Zagora, Ouarzazate, or Marrakech. Choose between authentic nomadic desert bivouacs or royal luxury glamping tents with private ensuite bathrooms and plush Berber bedding.",
+      "All journeys depart from Zagora. Choose between authentic nomadic desert bivouacs or royal luxury glamping tents with private ensuite bathrooms and plush Berber bedding.",
     timeline: "Planning Stage",
     img: article1Img,
   },

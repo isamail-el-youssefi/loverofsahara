@@ -6,7 +6,7 @@ export const de: SiteStrings = {
     homeDescription:
       "Authentische Sahara-Expeditionen, Luxus-Wüstencamps, 4x4-Dünenfahrten und Kameltrekking im Erg Chegaga, ab Zagora in Marokko.",
     agencyDescription:
-      "Private Sahara-Expeditionen, Kameltreks und 4x4-Dünenfahrten ab Zagora, Marrakesch und Agadir, Marokko.",
+      "Private Sahara-Expeditionen, Kameltreks und 4x4-Dünenfahrten ab Zagora, Marokko.",
     aboutTitle: "Über uns: Salah Mouna und das Team von Lover of Sahara",
     aboutDescription:
       "Lernen Sie Salah Mouna kennen, der in Zagora geboren und aufgewachsen ist, und das einheimische Team von Lover of Sahara: private 4x4-Expeditionen, Nomadencamps und Kameltreks im Erg Chegaga.",
@@ -78,7 +78,7 @@ export const de: SiteStrings = {
     faq: [
       { q: "Sind die Expeditionen privat?", a: "Ja. Jede Expedition ist eine private 4x4-Reise mit einer maßgeschneiderten Route. Sie sind nur mit Ihrer Gruppe und Ihrem Führer unterwegs." },
       { q: "Wer führt uns?", a: "Salah Mouna und unser einheimisches Team aus Zagora. Salah spricht Berberisch, Arabisch, Französisch und Englisch." },
-      { q: "Wo beginnen die Reisen?", a: "Wir bieten Reisen ab Zagora, Marrakesch und Agadir an, durch den Erg Chegaga und den Süden Marokkos." },
+      { q: "Wo beginnen die Reisen?", a: "Alle unsere Reisen starten in Zagora und führen durch den Erg Chegaga und den Süden Marokkos." },
       { q: "Lässt sich die Reise an uns anpassen?", a: "Ja. Alle Reisen lassen sich nach Ihren Wünschen anpassen. Nennen Sie uns Ihre Termine und die Gruppengröße, und wir gestalten die Reise rund um Sie." },
       { q: "Was sollten wir einpacken?", a: "Unser Wüsten-Packratgeber im Blog behandelt Kleidung, Sonnenschutz und was Sie für eine Nacht im Wüstencamp mitbringen sollten." },
     ],

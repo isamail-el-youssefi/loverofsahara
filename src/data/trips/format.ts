@@ -15,6 +15,10 @@ export const DEPARTURE_CITIES = Object.keys(CITY_LABELS);
 
 export const cityLabel = (city: string) => CITY_LABELS[city] ?? city;
 
-/** Cheapest total per person for the whole trip in EUR (best group-size rate x days). */
-export const fromPrice = (meta: Pick<TripMeta, "pricing">) =>
-  Math.min(...meta.pricing.map((p) => p.pricePerPersonPerDay * p.days));
+/** Total per person for one price row in EUR: the rate x days, or x nights (days - 1) for per-night trips. */
+export const tierTotal = (meta: Pick<TripMeta, "rateUnit">, tier: TripMeta["pricing"][number]) =>
+  tier.pricePerPersonPerDay * (meta.rateUnit === "night" ? tier.days - 1 : tier.days);
+
+/** Cheapest total per person for the whole trip in EUR (best group-size total). */
+export const fromPrice = (meta: Pick<TripMeta, "pricing" | "rateUnit">) =>
+  Math.min(...meta.pricing.map((p) => tierTotal(meta, p)));

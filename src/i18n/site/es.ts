@@ -6,7 +6,7 @@ export const es: SiteStrings = {
     homeDescription:
       "Expediciones auténticas por el Sahara, campamentos de lujo, travesías de dunas en 4x4 y rutas en camello por el Erg Chegaga, desde Zagora, Marruecos.",
     agencyDescription:
-      "Expediciones privadas por el Sahara, rutas en camello y travesías de dunas en 4x4 desde Zagora, Marrakech y Agadir, Marruecos.",
+      "Expediciones privadas por el Sahara, rutas en camello y travesías de dunas en 4x4 desde Zagora, Marruecos.",
     aboutTitle: "Quiénes somos: Salah Mouna y el equipo de Lover of Sahara",
     aboutDescription:
       "Conoce a Salah Mouna, nacido y criado en Zagora, y al equipo local de Lover of Sahara: expediciones privadas en 4x4, campamentos nómadas y rutas en camello por el Erg Chegaga.",
@@ -78,7 +78,7 @@ export const es: SiteStrings = {
     faq: [
       { q: "¿Las expediciones son privadas?", a: "Sí. Cada expedición es un viaje privado en 4x4 con una ruta a medida: solo tu grupo y tu guía." },
       { q: "¿Quién nos guiará?", a: "Salah Mouna y nuestro equipo nativo de Zagora. Salah habla bereber, árabe, francés e inglés." },
-      { q: "¿Desde dónde salen los viajes?", a: "Organizamos viajes desde Zagora, Marrakech y Agadir, por el Erg Chegaga y el sur de Marruecos." },
+      { q: "¿Desde dónde salen los viajes?", a: "Todos nuestros viajes salen desde Zagora y recorren el Erg Chegaga y el sur de Marruecos." },
       { q: "¿Se puede adaptar el viaje a nosotros?", a: "Sí. Todos los viajes se pueden personalizar según tus preferencias. Dinos tus fechas y el tamaño del grupo y diseñaremos el viaje a tu medida." },
       { q: "¿Qué debemos llevar?", a: "Nuestra guía de equipaje para el desierto, en el blog, explica la ropa, la protección solar y qué llevar para una noche en un campamento del desierto." },
     ],

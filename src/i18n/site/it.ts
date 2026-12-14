@@ -6,7 +6,7 @@ export const it: SiteStrings = {
     homeDescription:
       "Spedizioni autentiche nel Sahara, campi di lusso nel deserto, traversate delle dune in 4x4 e trekking in cammello nell’Erg Chegaga, con partenza da Zagora, Marocco.",
     agencyDescription:
-      "Spedizioni private nel Sahara, trekking in cammello e traversate delle dune in 4x4 da Zagora, Marrakech e Agadir, Marocco.",
+      "Spedizioni private nel Sahara, trekking in cammello e traversate delle dune in 4x4 da Zagora, Marocco.",
     aboutTitle: "Chi siamo: Salah Mouna e il team di Lover of Sahara",
     aboutDescription:
       "Conosci Salah Mouna, nato e cresciuto a Zagora, e il team locale di Lover of Sahara: spedizioni private in 4x4, campi nomadi e trekking in cammello nell’Erg Chegaga.",
@@ -78,7 +78,7 @@ export const it: SiteStrings = {
     faq: [
       { q: "Le spedizioni sono private?", a: "Sì. Ogni spedizione è un viaggio privato in 4x4 con un itinerario su misura: ci siete solo voi e la vostra guida." },
       { q: "Chi sarà la nostra guida?", a: "Salah Mouna e il nostro team nativo di Zagora. Salah parla berbero, arabo, francese e inglese." },
-      { q: "Da dove partono i viaggi?", a: "Organizziamo viaggi con partenza da Zagora, Marrakech e Agadir, attraverso l’Erg Chegaga e il sud del Marocco." },
+      { q: "Da dove partono i viaggi?", a: "Tutti i nostri viaggi partono da Zagora, attraverso l’Erg Chegaga e il sud del Marocco." },
       { q: "Il viaggio si può adattare a noi?", a: "Sì. Tutti i viaggi si possono personalizzare secondo le tue preferenze. Indicaci le date e la dimensione del gruppo e costruiremo il viaggio intorno a te." },
       { q: "Cosa dobbiamo portare?", a: "La nostra guida ai bagagli per il deserto, sul blog, spiega abbigliamento, protezione solare e cosa portare per una notte in un campo nel deserto." },
     ],

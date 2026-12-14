@@ -352,6 +352,7 @@
     "category": "excursion",
     "durationDays": 2,
     "departureCity": "zagora",
+    "rateUnit": "night",
     "pricing": [
       {
         "persons": 2,
@@ -818,6 +819,7 @@
     "category": "excursion",
     "durationDays": 3,
     "departureCity": "zagora",
+    "rateUnit": "night",
     "pricing": [
       {
         "persons": 2,
@@ -1002,6 +1004,7 @@
     "category": "excursion",
     "durationDays": 2,
     "departureCity": "zagora",
+    "rateUnit": "night",
     "pricing": [
       {
         "persons": 2,

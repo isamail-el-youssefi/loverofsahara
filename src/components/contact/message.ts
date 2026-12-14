@@ -76,6 +76,7 @@ export interface TripInquiryParams {
   departureCity?: string | undefined;
   persons: number | "solo" | "custom";
   pricePerPersonPerDay?: number | undefined;
+  rateUnit?: "day" | "night" | undefined;
   totalPerPerson?: number | undefined;
   groupTotal?: number | undefined;
 }
@@ -105,7 +106,7 @@ export function buildTripInquiryMessage(p: TripInquiryParams): string {
   }
 
   if (p.totalPerPerson && !isCustom && !isSolo) {
-    lines.push(`• Quoted rate: €${p.totalPerPerson} per person (€${p.pricePerPersonPerDay}/day)`);
+    lines.push(`• Quoted rate: €${p.totalPerPerson} per person (€${p.pricePerPersonPerDay}/${p.rateUnit ?? "day"})`);
     if (p.groupTotal) {
       lines.push(`• Estimated total: €${p.groupTotal} (private group)`);
     }

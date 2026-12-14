@@ -22,7 +22,7 @@ export const es: PageStrings = {
     ],
     whereEyebrow: "Dónde estamos",
     whereTitle: "Zagora, puerta del Sahara",
-    whereText: "Nuestro equipo vive en Zagora. También organizamos viajes desde Marrakech y Agadir.",
+    whereText: "Nuestro equipo vive en Zagora. Todos nuestros viajes salen desde Zagora.",
     tabs: ["Contacto", "Cómo funciona", "Dónde estamos", "Tu guía", "FAQ"],
     talking: "Hablarás con {name}, {role}.",
     born: "Nacido y criado en Zagora, él y el equipo local planifican cada viaje en persona. Escribe en {langs}.",

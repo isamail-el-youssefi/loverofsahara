@@ -15,6 +15,7 @@ import {
   type TripInquiryParams,
 } from "@/components/contact/message";
 import { tripImage, type LocalizedTrip } from "@/data/trips";
+import { tierTotal } from "@/data/trips/format";
 import type { UiStrings } from "@/i18n/ui";
 import { useTripT } from "@/i18n/useTripT";
 
@@ -371,7 +372,7 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
 
   const selectedTier = typeof selected === "number" ? tiers.find((x) => x.persons === selected) : undefined;
   const pricePerPersonPerDay = selectedTier ? selectedTier.pricePerPersonPerDay : trip.fromPrice;
-  const totalPerPerson = selectedTier ? pricePerPersonPerDay * selectedTier.days : trip.fromPrice * trip.durationDays;
+  const totalPerPerson = selectedTier ? tierTotal(trip, selectedTier) : trip.fromPrice * trip.durationDays;
   const groupTotal = typeof selected === "number" ? totalPerPerson * selected : undefined;
 
   const inquiryParams: TripInquiryParams = {
@@ -380,6 +381,7 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
     departureCity: trip.departureCity,
     persons: selected,
     pricePerPersonPerDay: typeof selected === "number" ? pricePerPersonPerDay : undefined,
+    rateUnit: trip.rateUnit,
     totalPerPerson: typeof selected === "number" ? totalPerPerson : undefined,
     groupTotal,
   };
@@ -389,9 +391,9 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
   return (
     <div>
       {/* Table header */}
-      <div className="grid grid-cols-12 pb-2.5 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
-        <span className="col-span-5">{T.group}</span>
-        <span className="col-span-3 text-center">{T.perDay}</span>
+      <div className="grid grid-cols-12 items-end gap-x-2 pb-2.5 text-[11px] font-medium uppercase tracking-[0.14em] text-neutral-500">
+        <span className="col-span-4">{T.group}</span>
+        <span className="col-span-4 text-center">{trip.rateUnit === "night" ? T.perNight : T.perDay}</span>
         <span className="col-span-4 text-right">{T.total}</span>
       </div>
 
@@ -408,7 +410,7 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
                 compact ? "py-2.5" : "py-3.5"
               } ${isSelected ? "bg-ink/[0.04]" : "hover:bg-ink/[0.02]"}`}
             >
-              <span className="col-span-5 flex items-center gap-2 text-[15px] text-ink">
+              <span className="col-span-4 flex items-center gap-2 text-[15px] text-ink">
                 <span
                   className={`h-1.5 w-1.5 shrink-0 rounded-full transition-all ${
                     isSelected
@@ -421,7 +423,7 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
                   {p.persons} {p.persons === 1 ? T.person : T.people}
                 </span>
               </span>
-              <span className="col-span-3 text-center text-[15px] text-ink/65">
+              <span className="col-span-4 text-center text-[15px] text-ink/65">
                 {money.format(p.pricePerPersonPerDay)}
               </span>
               <span
@@ -429,7 +431,7 @@ export function PricingTable({ ctx, compact = false }: { ctx: TripCtx; compact?:
                   compact ? "text-[16px]" : "text-[19px]"
                 }`}
               >
-                {money.format(p.pricePerPersonPerDay * p.days)}
+                {money.format(tierTotal(trip, p))}
               </span>
             </button>
           );
@@ -526,7 +528,7 @@ export function PlanButton({ ctx, dark = false }: { ctx: TripCtx; dark?: boolean
   const defaultTier = [...ctx.trip.pricing].sort((a, b) => a.persons - b.persons)[0];
   const persons = defaultTier ? defaultTier.persons : 2;
   const totalPerPerson = defaultTier
-    ? defaultTier.pricePerPersonPerDay * defaultTier.days
+    ? tierTotal(ctx.trip, defaultTier)
     : ctx.trip.fromPrice * ctx.trip.durationDays;
   const groupTotal = defaultTier ? totalPerPerson * defaultTier.persons : totalPerPerson * 2;
 
@@ -536,6 +538,7 @@ export function PlanButton({ ctx, dark = false }: { ctx: TripCtx; dark?: boolean
     departureCity: ctx.trip.departureCity,
     persons,
     pricePerPersonPerDay: defaultTier?.pricePerPersonPerDay ?? ctx.trip.fromPrice,
+    rateUnit: ctx.trip.rateUnit,
     totalPerPerson,
     groupTotal,
   };

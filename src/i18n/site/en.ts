@@ -6,7 +6,7 @@ export const en: SiteStrings = {
     homeDescription:
       "Authentic Sahara desert expeditions, luxury desert camps, 4x4 dune crossings, and camel trekking in Erg Chegaga from Zagora, Morocco.",
     agencyDescription:
-      "Private Sahara desert expeditions, camel treks and 4x4 dune crossings from Zagora, Marrakech and Agadir, Morocco.",
+      "Private Sahara desert expeditions, camel treks and 4x4 dune crossings from Zagora, Morocco.",
     aboutTitle: "About Us: Salah Mouna & the Lover of Sahara Team",
     aboutDescription:
       "Meet Salah Mouna, born and raised in Zagora, and the native team behind Lover of Sahara: private 4x4 expeditions, nomad camps and camel treks in Erg Chegaga.",
@@ -78,7 +78,7 @@ export const en: SiteStrings = {
     faq: [
       { q: "Are the expeditions private?", a: "Yes. Every expedition is a private 4x4 journey with a tailored route, so it is just your group and your guide." },
       { q: "Who will guide us?", a: "Salah Mouna and our native team from Zagora. Salah speaks Berber, Arabic, French and English." },
-      { q: "Where do the trips start?", a: "We run trips from Zagora, Marrakech and Agadir, across Erg Chegaga and the south of Morocco." },
+      { q: "Where do the trips start?", a: "All our trips start from Zagora and run across Erg Chegaga and the south of Morocco." },
       { q: "Can the trip be adapted to us?", a: "Yes. All trips can be customised to suit your preferences. Tell us your dates and group size and we will shape the journey around you." },
       { q: "What should we pack?", a: "Our Desert Packing Guide on the blog covers clothing, sun protection and what to bring for a night in a desert camp." },
     ],
